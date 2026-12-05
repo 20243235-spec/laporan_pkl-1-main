@@ -11,176 +11,163 @@
             margin: 0;
             padding: 0;
             box-sizing: border-box;
+            font-family: Arial, sans-serif;
         }
 
         body {
-            font-family: Arial, sans-serif;
-            background: #f3f6fb;
-            color: #263449;
-            line-height: 1.7;
+            background: #f4f6fa;
+            color: #333;
         }
 
+        /* Navbar */
         header {
-            background: #102b4e;
-            color: white;
-            padding: 18px 7%;
+            background: white;
+            padding: 20px 8%;
             display: flex;
             justify-content: space-between;
             align-items: center;
+            box-shadow: 0 2px 5px #ddd;
         }
 
-        header span {
-            color: #b9d7ff;
-            font-size: 13px;
-        }
-
-        .container {
-            width: 90%;
-            max-width: 1000px;
-            margin: 35px auto;
-        }
-
-        .hero {
-            background: linear-gradient(120deg, #12365f, #1675bd);
-            color: white;
-            padding: 42px 38px;
-            border-radius: 18px;
-            margin-bottom: 25px;
-        }
-
-        .hero small {
-            color: #cce4ff;
-            letter-spacing: 2px;
+        .logo {
+            font-size: 23px;
             font-weight: bold;
-        }
-
-        .hero h1 {
-            font-size: 40px;
-            margin: 10px 0;
-        }
-
-        .hero p {
-            color: #e4f1ff;
-        }
-
-        .tag {
-            display: inline-block;
-            margin-top: 20px;
-            padding: 7px 13px;
-            border: 1px solid white;
-            border-radius: 30px;
-            font-size: 13px;
-        }
-
-        .section {
-            background: white;
-            padding: 28px 30px;
-            border-radius: 15px;
-            margin-bottom: 20px;
-            box-shadow: 0 5px 20px rgba(30, 55, 90, 0.06);
-        }
-
-        .section h2 {
-            color: #14558d;
-            font-size: 21px;
-            margin-bottom: 17px;
-            padding-bottom: 10px;
-            border-bottom: 2px solid #e7f0fa;
-        }
-
-        .info-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 13px;
-        }
-
-        .info-item {
-            background: #f5f8fc;
-            padding: 13px 15px;
-            border-radius: 9px;
-        }
-
-        .info-item strong {
-            display: block;
-            color: #64758b;
-            font-size: 12px;
-        }
-
-        .info-item span {
-            font-weight: 600;
-        }
-
-        .section p {
-            margin-bottom: 10px;
-        }
-
-        .activity {
-            border-left: 3px solid #2c85cb;
-            padding: 2px 0 3px 18px;
-            margin: 17px 0;
-        }
-
-        .activity h3 {
-            color: #244d76;
-            font-size: 16px;
-            margin-bottom: 5px;
-        }
-
-        .activity p {
-            color: #526176;
-            margin: 0;
-        }
-
-        ul {
-            padding-left: 22px;
-        }
-
-        li {
-            margin: 7px 0;
+            color: #17447c;
         }
 
         .back {
-            display: inline-block;
-            text-decoration: none;
+            background: #17447c;
             color: white;
-            background: #1769a8;
-            padding: 11px 19px;
-            border-radius: 8px;
-            font-weight: 600;
+            text-decoration: none;
+            padding: 10px 18px;
+            border-radius: 5px;
         }
 
-        .back:hover {
-            background: #104d7d;
-        }
-
-        footer {
+        /* Judul */
+        .hero {
             text-align: center;
-            color: #758398;
-            font-size: 13px;
-            padding: 10px 0 25px;
+            padding: 55px 20px;
+            background: #eaf2fc;
         }
 
-        @media (max-width: 600px) {
+        .hero h1 {
+            font-size: 32px;
+            color: #17447c;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        /* Card */
+        .card {
+            background: white;
+            padding: 25px;
+            margin-bottom: 22px;
+            border-radius: 8px;
+            border: 1px solid #e5e5e5;
+        }
+
+        .card h2 {
+            color: #17447c;
+            font-size: 21px;
+            margin-bottom: 18px;
+            border-bottom: 2px solid #eaf2fc;
+            padding-bottom: 12px;
+        }
+
+        .card p {
+            color: #555;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        /* Informasi Siswa */
+        .info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .info-item {
+            background: #f4f7fb;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .info-item span {
+            font-size: 13px;
+            color: #777;
+        }
+
+        .info-item h3 {
+            font-size: 16px;
+            margin-top: 8px;
+            color: #333;
+        }
+
+        /* Kegiatan */
+        .activity {
+            margin-bottom: 20px;
+        }
+
+        .activity h3 {
+            color: #333;
+            font-size: 16px;
+            margin-bottom: 7px;
+        }
+
+        .activity p {
+            color: #666;
+        }
+
+        /* Daftar Hasil */
+        .card ul {
+            padding-left: 22px;
+            color: #555;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        /* Footer */
+        footer {
+            background: #17447c;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            margin-top: 50px;
+            font-size: 14px;
+        }
+
+        /* Responsive */
+        @media(max-width: 600px) {
             header {
-                flex-direction: column;
-                align-items: flex-start;
-                gap: 8px;
+                padding: 15px 5%;
             }
 
-            .hero {
-                padding: 30px 23px;
+            .logo {
+                font-size: 19px;
             }
 
             .hero h1 {
-                font-size: 30px;
+                font-size: 25px;
             }
 
-            .section {
-                padding: 23px 20px;
-            }
-
-            .info-grid {
+            .info {
                 grid-template-columns: 1fr;
+            }
+
+            .card {
+                padding: 18px;
             }
         }
     </style>
@@ -188,235 +175,304 @@
 
 <body>
 
+    <!-- Navbar -->
     <header>
-        <strong>LAPORAN PRAKTIK KERJA LAPANGAN</strong>
-        <span>PT. HUMMATECH</span>
+        <div class="logo">PKL Report</div>
+
+        <a href="praktek-pkl.html#dokumentasi" class="back">
+            ← Kembali
+        </a>
     </header>
 
-    <main class="container">
 
-        <section class="hero">
-            <small>LAPORAN INDIVIDU • 02</small>
-            <h1>Maria Ulfa</h1>
-            <p>
-                Dokumentasi kegiatan dan pengalaman selama
-                melaksanakan Praktik Kerja Lapangan di PT. HUMMATECH.
-            </p>
-            <div class="tag">
-                Digital Marketing &amp; Project Management
-            </div>
-        </section>
+    <!-- Judul -->
+    <section class="hero">
+        <h1>Laporan PKL Individu</h1>
 
-        <section class="section">
+        <p>
+            Laporan kegiatan Praktik Kerja Lapangan
+            selama melaksanakan PKL di PT. HUMMATECH.
+        </p>
+    </section>
+
+
+    <div class="container">
+
+        <!-- Informasi Siswa -->
+        <section class="card">
             <h2>Informasi Siswa</h2>
 
-            <div class="info-grid">
+            <div class="info">
+
                 <div class="info-item">
-                    <strong>Nama</strong>
-                    <span>Maria Ulfa</span>
+                    <span>Nama Siswa</span>
+                    <h3>MARIA ULFA</h3>
                 </div>
 
                 <div class="info-item">
-                    <strong>Asal Sekolah</strong>
-                    <span>SMKN 9 Malang</span>
+                    <span>Nomor Laporan</span>
+                    <h3>02</h3>
                 </div>
 
                 <div class="info-item">
-                    <strong>Tempat PKL</strong>
-                    <span>PT. HUMMATECH</span>
+                    <span>Asal Sekolah</span>
+                    <h3>SMKN 9 MALANG</h3>
                 </div>
 
                 <div class="info-item">
-                    <strong>Divisi</strong>
-                    <span>Digital Marketing dan Project Management</span>
+                    <span>Tempat PKL</span>
+                    <h3>PT. HUMMATECH</h3>
                 </div>
 
                 <div class="info-item">
-                    <strong>Periode Kegiatan dalam Jurnal</strong>
-                    <span>23 Juni – 28 Agustus 2026</span>
+                    <span>Bidang Kegiatan</span>
+                    <h3>Digital Marketing dan Project Management</h3>
                 </div>
 
                 <div class="info-item">
-                    <strong>Nomor Laporan</strong>
-                    <span>02</span>
+                    <span>Periode Kegiatan dalam Jurnal</span>
+                    <h3>Juni - Agustus 2026</h3>
                 </div>
+
             </div>
         </section>
 
-        <section class="section">
-            <h2>Pendahuluan</h2>
+
+        <!-- Pendahuluan -->
+        <section class="card">
+            <h2>01. Pendahuluan</h2>
 
             <p>
-                Praktik Kerja Lapangan (PKL) merupakan kegiatan
-                pembelajaran yang memberikan kesempatan kepada siswa
-                untuk mengenal lingkungan kerja dan menerapkan
-                pengetahuan yang telah dipelajari.
+                Praktik Kerja Lapangan merupakan kegiatan
+                pembelajaran yang memberikan kesempatan kepada
+                siswa untuk mengenal dunia kerja secara langsung.
+                Selama melaksanakan PKL di PT. HUMMATECH, saya
+                mendapatkan pengalaman dan pengetahuan baru,
+                khususnya dalam bidang Digital Marketing dan
+                Project Management.
             </p>
 
             <p>
-                Selama menjalani PKL di PT. HUMMATECH, saya mengikuti
-                kegiatan pembelajaran bersama mentor dan mengerjakan
-                tugas sesuai arahan yang diberikan.
-            </p>
-
-            <p>
-                Dalam jurnal kegiatan, saya memulai pembelajaran di
-                bidang Digital Marketing, kemudian mengikuti proses
-                seleksi dan bergabung dengan Divisi Project Management.
+                Selama kegiatan berlangsung, saya mempelajari
+                penggunaan Adobe Photoshop, mengerjakan tugas
+                Digital Marketing, serta mengikuti pembelajaran
+                di Divisi Project Management. Kegiatan tersebut
+                membantu saya memahami proses kerja dan
+                meningkatkan keterampilan dalam menyelesaikan tugas.
             </p>
         </section>
 
-        <section class="section">
-            <h2>Kegiatan Selama PKL</h2>
+
+        <!-- Kegiatan -->
+        <section class="card">
+            <h2>02. Kegiatan Selama PKL</h2>
 
             <div class="activity">
-                <h3>1. Pengenalan Digital Marketing</h3>
+                <h3>1. Mempelajari Digital Marketing</h3>
                 <p>
-                    Pada awal kegiatan, saya mengikuti sesi Zoom dan
-                    absensi bersama mentor, mempelajari materi Digital
-                    Marketing melalui bio grup, serta membuat backlog
-                    untuk mencatat rencana pekerjaan dan target yang
-                    akan dikerjakan.
+                    Mempelajari materi dasar Digital Marketing
+                    melalui arahan mentor. Selain itu, membuat
+                    backlog untuk mencatat rencana pekerjaan
+                    dan target yang akan dikerjakan selama
+                    kegiatan PKL.
                 </p>
             </div>
 
             <div class="activity">
                 <h3>2. Belajar Adobe Photoshop</h3>
                 <p>
-                    Saya menginstal Adobe Photoshop dan mempelajari
-                    tampilan antarmuka serta fungsi tools dasar,
-                    seperti Move Tool, Selection Tool, Brush Tool,
-                    dan Text Tool. Saya juga berlatih mengedit gambar,
-                    menambahkan teks, mengatur layer, dan membuat
-                    desain sederhana.
+                    Menginstal Adobe Photoshop dan mempelajari
+                    tampilan serta fungsi tools dasar, seperti
+                    Move Tool, Selection Tool, Brush Tool,
+                    dan Text Tool. Saya juga mencoba mengedit
+                    gambar, menambahkan teks, mengatur layer,
+                    serta membuat desain sederhana.
                 </p>
             </div>
 
             <div class="activity">
-                <h3>3. Mengerjakan Task 2</h3>
+                <h3>3. Mengerjakan Task 2 GetSkill</h3>
                 <p>
-                    Saya mengerjakan Task 2 sesuai arahan mentor,
-                    termasuk tugas bertema GetSkill dan GetHost.
-                    Setelah mendapatkan masukan, saya melakukan
-                    revisi dan memperbaiki hasil pekerjaan sampai
-                    mendapatkan persetujuan mentor.
+                    Mengerjakan tugas Task 2 bertema GetSkill
+                    sesuai arahan mentor. Setelah mendapatkan
+                    masukan, saya melakukan revisi dan memperbaiki
+                    hasil pekerjaan agar sesuai dengan ketentuan
+                    yang diberikan.
                 </p>
             </div>
 
             <div class="activity">
-                <h3>4. Pengerjaan Konten Instagram dan Task 3</h3>
+                <h3>4. Mengerjakan Task 2 GetHost</h3>
                 <p>
-                    Setelah tugas GetHost disetujui, saya melanjutkan
-                    Task 2 Real Instagram Kodelisensi. Berikutnya,
-                    saya mengerjakan Task 3 Milink.id, membuat Feed
-                    MiSchool, serta membuat video untuk Hummatech.
+                    Melanjutkan pengerjaan Task 2 bertema GetHost.
+                    Kegiatan ini dilakukan dengan mengikuti
+                    arahan mentor, memperbaiki hasil pekerjaan,
+                    serta menunggu proses pemeriksaan dan
+                    persetujuan dari mentor.
                 </p>
             </div>
 
             <div class="activity">
-                <h3>5. Perpindahan ke Divisi Project Management</h3>
+                <h3>5. Membuat Konten Instagram Kodelisensi</h3>
                 <p>
-                    Pada akhir Juli, saya mendapat informasi bahwa
-                    saya tidak lagi berada di Divisi Digital Marketing.
-                    Saya mempelajari informasi mengenai beberapa
-                    divisi, kemudian mengikuti proses seleksi untuk
-                    Divisi Project Management. Setelah dinyatakan
-                    diterima, saya bergabung dengan grup divisi tersebut.
+                    Melanjutkan pengerjaan Task 2 Real Instagram
+                    Kodelisensi setelah tugas GetHost disetujui.
+                    Selama pengerjaan, saya juga memperbarui
+                    backlog untuk mencatat perkembangan tugas
+                    dan menunggu hasil revisi dari mentor.
                 </p>
             </div>
 
             <div class="activity">
-                <h3>6. Mengerjakan Tugas Minggu Pertama</h3>
+                <h3>6. Mengerjakan Task 3 Milink.id</h3>
                 <p>
-                    Di Divisi Project Management, saya mengikuti Zoom
-                    dan mengerjakan tugas minggu pertama, yaitu membuat
-                    mind map menggunakan draw.io. Saya juga menyimak
-                    penjelasan mentor mengenai materi Project Manager.
+                    Mengerjakan Task 3 Milink.id sesuai dengan
+                    arahan yang diberikan. Setelah pekerjaan
+                    selesai, saya menunggu proses revisi,
+                    memeriksa kembali hasil pekerjaan, dan
+                    memperbarui backlog sebagai dokumentasi.
                 </p>
             </div>
 
             <div class="activity">
-                <h3>7. Mempelajari Project Charter</h3>
+                <h3>7. Membuat Feed MiSchool</h3>
                 <p>
-                    Saya membaca instruksi tugas minggu kedua dan
-                    menyusun simulasi Project Charter menggunakan
-                    Microsoft Word. Pekerjaan dilakukan dengan
-                    melengkapi bagian-bagian dokumen sesuai arahan,
-                    kemudian memeriksa kembali hasilnya sebelum
-                    dikumpulkan ke grup divisi.
+                    Mengerjakan Task 3 berupa pembuatan Feed
+                    MiSchool. Setelah menyelesaikan tugas,
+                    saya mengirimkan hasil pekerjaan untuk
+                    diperiksa mentor dan mendapatkan persetujuan.
                 </p>
             </div>
 
             <div class="activity">
-                <h3>8. Mempelajari FSD dan Membuat Dokumen</h3>
+                <h3>8. Membuat Video Hummatech</h3>
                 <p>
-                    Pada minggu berikutnya, saya mengerjakan tugas
-                    menggunakan Microsoft Word dan mempelajari FSD
-                    (Functional Specification Document). Saya
-                    kemudian mulai praktik membuat dokumen FSD
-                    untuk memahami proses penyusunan spesifikasi
-                    fungsional suatu sistem.
+                    Melanjutkan Task 3 dengan membuat video
+                    untuk Hummatech. Kegiatan ini dilakukan
+                    setelah menyelesaikan tugas Feed MiSchool.
+                    Saya juga mencatat perkembangan pekerjaan
+                    melalui backlog.
                 </p>
             </div>
+
+            <div class="activity">
+                <h3>9. Mengikuti Seleksi Divisi Project Management</h3>
+                <p>
+                    Setelah tidak lagi berada di Divisi Digital
+                    Marketing, saya mempelajari beberapa divisi
+                    yang tersedia. Selanjutnya, saya mengikuti
+                    proses seleksi untuk bergabung dengan
+                    Divisi Project Management dan akhirnya
+                    diterima di divisi tersebut.
+                </p>
+            </div>
+
+            <div class="activity">
+                <h3>10. Membuat Mind Map Menggunakan draw.io</h3>
+                <p>
+                    Setelah bergabung dengan Divisi Project
+                    Management, saya mengerjakan tugas minggu
+                    pertama berupa pembuatan mind map menggunakan
+                    draw.io. Saya juga mengikuti penjelasan
+                    mentor mengenai materi Project Manager.
+                </p>
+            </div>
+
+            <div class="activity">
+                <h3>11. Mempelajari dan Membuat Project Charter</h3>
+                <p>
+                    Mengerjakan tugas minggu kedua menggunakan
+                    Microsoft Word dengan membuat simulasi
+                    Project Charter. Saya menyusun dan melengkapi
+                    bagian-bagian dokumen sesuai arahan mentor,
+                    kemudian memeriksa hasilnya sebelum dikumpulkan.
+                </p>
+            </div>
+
+            <div class="activity">
+                <h3>12. Mempelajari Functional Specification Document (FSD)</h3>
+                <p>
+                    Mempelajari materi FSD untuk memahami fungsi,
+                    struktur, dan isi dokumen spesifikasi
+                    fungsional. Setelah itu, saya mulai praktik
+                    membuat dokumen FSD dan mengirimkannya ke
+                    grup Project Management untuk diperiksa
+                    serta mendapatkan masukan dari mentor.
+                </p>
+            </div>
+
         </section>
 
-        <section class="section">
-            <h2>Pengalaman dan Pembelajaran</h2>
+
+        <!-- Pengalaman -->
+        <section class="card">
+            <h2>03. Pengalaman dan Pembelajaran</h2>
 
             <p>
-                Selama PKL, saya mendapatkan pengalaman menggunakan
-                Adobe Photoshop untuk membuat dan mengedit desain
-                sederhana. Saya juga belajar menyelesaikan tugas
-                berdasarkan instruksi, menerima masukan dari mentor,
-                serta melakukan revisi agar hasil pekerjaan menjadi
-                lebih baik.
+                Selama mengikuti kegiatan PKL, saya mendapatkan
+                banyak pengalaman baru, terutama dalam menggunakan
+                Adobe Photoshop dan mengerjakan tugas Digital
+                Marketing. Saya juga belajar menyelesaikan
+                pekerjaan sesuai arahan mentor, menerima masukan,
+                dan melakukan revisi agar hasil pekerjaan
+                menjadi lebih baik.
             </p>
 
             <p>
                 Setelah bergabung dengan Divisi Project Management,
-                saya mulai mengenal kegiatan seperti membuat mind map,
-                menyusun Project Charter, dan mempelajari FSD.
+                saya mendapatkan pengalaman dalam membuat mind map,
+                menyusun Project Charter, serta mempelajari
+                Functional Specification Document (FSD).
                 Kegiatan tersebut membantu saya memahami pentingnya
-                perencanaan, ketelitian, pencatatan progres, dan
-                penyusunan dokumen dalam sebuah proyek.
+                perencanaan, ketelitian, dan penyusunan dokumen
+                dalam sebuah proyek.
             </p>
         </section>
 
-        <section class="section">
-            <h2>Hasil Pekerjaan</h2>
+
+        <!-- Hasil -->
+        <section class="card">
+            <h2>04. Hasil Pekerjaan</h2>
 
             <ul>
-                <li>Mempelajari penggunaan dasar Adobe Photoshop.</li>
-                <li>Mengerjakan dan merevisi tugas Digital Marketing bertema GetSkill dan GetHost.</li>
-                <li>Mengerjakan konten Real Instagram Kodelisensi dan tugas Milink.id.</li>
-                <li>Mengerjakan Feed MiSchool dan video Hummatech.</li>
+                <li>Mempelajari dasar penggunaan Adobe Photoshop.</li>
+                <li>Menyelesaikan dan melakukan revisi Task 2 GetSkill.</li>
+                <li>Mengerjakan Task 2 GetHost.</li>
+                <li>Mengerjakan konten Real Instagram Kodelisensi.</li>
+                <li>Mengerjakan Task 3 Milink.id.</li>
+                <li>Membuat Feed MiSchool.</li>
+                <li>Membuat video Hummatech.</li>
                 <li>Membuat mind map menggunakan draw.io.</li>
                 <li>Menyusun simulasi Project Charter menggunakan Microsoft Word.</li>
-                <li>Mempelajari dan membuat dokumen FSD untuk diperiksa mentor.</li>
+                <li>Mempelajari dan membuat dokumen FSD.</li>
             </ul>
         </section>
 
-        <section class="section">
-            <h2>Penutup</h2>
+
+        <!-- Penutup -->
+        <section class="card">
+            <h2>05. Penutup</h2>
 
             <p>
-                Melalui kegiatan PKL di PT. HUMMATECH, saya memperoleh
-                pengetahuan dan pengalaman baru, baik di bidang Digital
-                Marketing maupun Project Management. Saya belajar
-                menggunakan aplikasi, mengerjakan tugas sesuai arahan,
-                memperbaiki pekerjaan berdasarkan masukan, serta
-                menyusun dokumen proyek.
+                Kegiatan Praktik Kerja Lapangan di PT. HUMMATECH
+                memberikan pengalaman yang bermanfaat bagi saya.
+                Melalui kegiatan ini, saya dapat menambah wawasan
+                mengenai Digital Marketing dan Project Management.
+                Saya juga belajar menggunakan aplikasi, mengerjakan
+                tugas, menerima masukan, dan menyusun dokumen proyek.
+                Saya berharap pengalaman yang diperoleh selama PKL
+                dapat menjadi bekal untuk meningkatkan kemampuan
+                dan menghadapi dunia kerja di masa mendatang.
             </p>
         </section>
 
-        <a href="praktek-pkl.html#dokumentasi" class="back">
-            ← Kembali ke Halaman Utama
-        </a>
+    </div>
 
-    </main>
 
+    <!-- Footer -->
     <footer>
-        © 2026 Laporan PKL PT. HUMMATECH
+        <p>© 2026 PKL Report | SMKN 9 MALANG</p>
+        <p>PT. HUMMATECH</p>
     </footer>
 
 </body>
