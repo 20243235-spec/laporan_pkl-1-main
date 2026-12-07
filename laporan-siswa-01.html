@@ -85,6 +85,7 @@
             color: #555;
             line-height: 1.8;
             font-size: 15px;
+            margin-bottom: 10px;
         }
 
         .info {
@@ -124,6 +125,43 @@
             color: #666;
         }
 
+        /* Dokumentasi Foto Kegiatan */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .gallery-item {
+            background: #f4f7fb;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #e5e5e5;
+            transition: 0.3s;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px #00000020;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .gallery-item p {
+            padding: 12px;
+            text-align: center;
+            font-size: 14px;
+            color: #17447c;
+            font-weight: bold;
+            margin: 0;
+        }
+
         footer {
             background: #17447c;
             color: white;
@@ -153,6 +191,10 @@
             .card {
                 padding: 18px;
             }
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
 </head>
@@ -176,6 +218,7 @@
 
     <div class="container">
 
+        <!-- Informasi Siswa -->
         <section class="card">
             <h2>Informasi Siswa</h2>
 
@@ -212,6 +255,7 @@
             </div>
         </section>
 
+        <!-- Pendahuluan -->
         <section class="card">
             <h2>01. Pendahuluan</h2>
             <p>
@@ -228,6 +272,7 @@
             </p>
         </section>
 
+        <!-- Kegiatan -->
         <section class="card">
             <h2>02. Kegiatan Selama PKL</h2>
 
@@ -427,6 +472,7 @@
             </div>
         </section>
 
+        <!-- Pengalaman -->
         <section class="card">
             <h2>03. Pengalaman dan Pembelajaran</h2>
             <p>
@@ -444,6 +490,7 @@
             </p>
         </section>
 
+        <!-- Hasil Pekerjaan -->
         <section class="card">
             <h2>04. Hasil Pekerjaan</h2>
             <p>
@@ -458,8 +505,39 @@
             </p>
         </section>
 
+        <!-- Dokumentasi Foto -->
+        <section class="card" id="dokumentasi">
+            <h2>05. Dokumentasi Foto Kegiatan</h2>
+
+            <p>
+                Berikut merupakan beberapa dokumentasi kegiatan
+                selama melaksanakan Praktik Kerja Lapangan
+                di PT. HUMMATECH.
+            </p>
+
+            <div class="gallery">
+
+                <div class="gallery-item">
+                    <img src="images/WhatsApp Image.jpeg" alt="Dokumentasi Kegiatan 1">
+                    <p>Dokumentasi Kegiatan 1</p>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/alpa.jpeg" alt="Dokumentasi Kegiatan 2">
+                    <p>Dokumentasi Kegiatan 2</p>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/WhatsApp Image 2026-12-07 at 23.06.17.jpeg" alt="Dokumentasi Kegiatan 3">
+                    <p>Dokumentasi Kegiatan 3</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Penutup -->
         <section class="card">
-            <h2>05. Penutup</h2>
+            <h2>06. Penutup</h2>
             <p>
                 Kegiatan Praktik Kerja Lapangan di PT. HUMMATECH
                 memberikan pengalaman yang bermanfaat bagi saya.

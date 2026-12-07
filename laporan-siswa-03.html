@@ -89,6 +89,7 @@
             color: #555;
             line-height: 1.8;
             font-size: 15px;
+            margin-bottom: 10px;
         }
 
         /* Informasi Siswa */
@@ -138,6 +139,43 @@
             font-size: 15px;
         }
 
+        /* Dokumentasi Foto */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .gallery-item {
+            background: #f4f7fb;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #e5e5e5;
+            transition: 0.3s;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px #00000020;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .gallery-item p {
+            padding: 12px;
+            text-align: center;
+            font-size: 14px;
+            color: #17447c;
+            font-weight: bold;
+            margin: 0;
+        }
+
         /* Footer */
         footer {
             background: #17447c;
@@ -169,6 +207,10 @@
             .card {
                 padding: 18px;
             }
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
 </head>
@@ -184,7 +226,6 @@
         </a>
     </header>
 
-
     <!-- Judul -->
     <section class="hero">
         <h1>Laporan PKL Individu</h1>
@@ -194,7 +235,6 @@
             selama melaksanakan PKL di PT. HUMMATECH.
         </p>
     </section>
-
 
     <div class="container">
 
@@ -231,12 +271,11 @@
 
                 <div class="info-item">
                     <span>Periode Kegiatan dalam Jurnal</span>
-                    <h3>Juni - Oktober 2026</h3>
+                    <h3>Juni - November 2026</h3>
                 </div>
 
             </div>
         </section>
-
 
         <!-- Pendahuluan -->
         <section class="card">
@@ -259,7 +298,6 @@
                 perencanaan dan pemantauan proyek.
             </p>
         </section>
-
 
         <!-- Kegiatan -->
         <section class="card">
@@ -551,9 +589,7 @@
                     dan rencana penanganan.
                 </p>
             </div>
-
         </section>
-
 
         <!-- Pengalaman -->
         <section class="card">
@@ -585,7 +621,6 @@
             </p>
         </section>
 
-
         <!-- Hasil -->
         <section class="card">
             <h2>04. Hasil Pekerjaan</h2>
@@ -606,10 +641,39 @@
             </ul>
         </section>
 
+        <!-- Dokumentasi Foto -->
+        <section class="card" id="dokumentasi">
+            <h2>05. Dokumentasi Foto Kegiatan</h2>
+
+            <p>
+                Berikut merupakan beberapa dokumentasi kegiatan
+                selama melaksanakan Praktik Kerja Lapangan
+                di PT. HUMMATECH.
+            </p>
+
+            <div class="gallery">
+
+                <div class="gallery-item">
+                    <img src="images/Screenshot 2026-12-04 161458.png" alt="Foto Kegiatan 1">
+                    <p>Dokumentasi Kegiatan</p>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/Screenshot 2026-12-04 161516.png" alt="Foto Kegiatan 2">
+                    <p>Dokumentasi Kegiatan</p>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/Screenshot 2026-12-04 161528.png" alt="Foto Kegiatan 3">
+                    <p>Dokumentasi Kegiatan</p>
+                </div>
+
+            </div>
+        </section>
 
         <!-- Penutup -->
         <section class="card">
-            <h2>05. Penutup</h2>
+            <h2>06. Penutup</h2>
 
             <p>
                 Kegiatan Praktik Kerja Lapangan di PT. HUMMATECH
@@ -631,7 +695,6 @@
         </section>
 
     </div>
-
 
     <!-- Footer -->
     <footer>

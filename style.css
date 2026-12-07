@@ -1,7 +1,10 @@
 
-/* =========================
-   1. PENGATURAN DASAR
-========================= */
+/* =================================
+   WEBSITE LAPORAN PKL HUMMATECH
+   Desain Modern dan Sederhana
+================================= */
+
+/* PENGATURAN DASAR */
 * {
     margin: 0;
     padding: 0;
@@ -9,36 +12,62 @@
     scroll-behavior: smooth;
 }
 
-body {
-    font-family: Arial, sans-serif;
-    background: #f5f8ff;
-    color: #142d55;
+:root {
+    --biru: #315f91;
+    --biru-tua: #203f63;
+    --biru-muda: #eaf1f8;
+    --teks: #334155;
+    --abu: #718096;
+    --putih: #ffffff;
+    --garis: #e5eaf0;
 }
 
-/* =========================
-   2. NAVBAR
-========================= */
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f9fc;
+    color: var(--teks);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+section {
+    scroll-margin-top: 90px;
+}
+
+/* NAVBAR */
 .navbar {
     position: sticky;
     top: 0;
     z-index: 100;
+
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 18px 6%;
-    background: rgba(255, 255, 255, 0.96);
-    box-shadow: 0 3px 15px #00000010;
+
+    padding: 15px 7%;
     gap: 20px;
+
+    background: rgba(255,255,255,0.96);
+    border-bottom: 1px solid var(--garis);
+    box-shadow: 0 3px 15px rgba(0,0,0,0.04);
 }
 
 .logo {
     display: flex;
     align-items: center;
     gap: 10px;
-    font-size: 21px;
+
+    color: var(--biru-tua);
+    font-size: 20px;
     font-weight: bold;
-    color: #123b78;
-    text-decoration: none;
 }
 
 .logo img {
@@ -49,43 +78,57 @@ body {
 
 nav {
     display: flex;
-    gap: 20px;
+    align-items: center;
+    gap: 22px;
     flex-wrap: wrap;
 }
 
 nav a {
-    text-decoration: none;
-    color: #18345c;
+    color: #475569;
     font-size: 13px;
     font-weight: bold;
+    transition: 0.3s;
 }
 
 nav a:hover {
-    color: #2878e5;
+    color: var(--biru);
 }
 
 .nav-button,
 .button {
     display: inline-block;
-    background: #153e7b;
-    color: white;
     padding: 12px 20px;
-    border-radius: 25px;
-    text-decoration: none;
+
+    background: var(--biru);
+    color: white;
+
+    border-radius: 8px;
     font-size: 13px;
+    transition: 0.3s;
 }
 
-/* =========================
-   3. HOME
-========================= */
+.nav-button:hover,
+.button:hover {
+    background: var(--biru-tua);
+    transform: translateY(-2px);
+}
+
+/* HOME */
 .hero {
+    min-height: 560px;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 35px;
-    padding: 70px 7%;
-    min-height: 510px;
-    background: linear-gradient(120deg, #eaf3ff, #c6ddff);
+    gap: 45px;
+
+    padding: 75px 8%;
+
+    background: linear-gradient(
+        120deg,
+        #f5f8fc,
+        #e8f0f9
+    );
 }
 
 .hero-text {
@@ -95,27 +138,33 @@ nav a:hover {
 .label {
     display: inline-block;
     padding: 8px 15px;
-    border-radius: 20px;
-    background: #d9eaff;
-    color: #225ca6;
-    font-size: 12px;
-    font-weight: bold;
     margin-bottom: 20px;
+
+    color: var(--biru);
+    background: #e4edf7;
+
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
 }
 
 .hero h1 {
-    font-size: 43px;
-    line-height: 1.2;
+    color: var(--biru-tua);
+    font-size: clamp(32px, 4vw, 46px);
+    line-height: 1.3;
     margin-bottom: 20px;
 }
 
 .hero h1 span,
 h2 span {
-    color: #2876d4;
+    color: var(--biru);
 }
 
 .hero p {
-    line-height: 1.8;
+    max-width: 600px;
+    color: var(--abu);
+    font-size: 14px;
+    line-height: 1.9;
     margin-bottom: 20px;
 }
 
@@ -127,128 +176,114 @@ h2 span {
     width: 100%;
     height: 350px;
     object-fit: cover;
-    border-radius: 25px;
+
+    border-radius: 15px;
+    box-shadow: 0 12px 30px rgba(35,60,90,0.12);
 }
 
 .periode {
-    font-weight: bold;
-    color: #315b91;
     margin-top: 20px;
+    color: var(--biru);
+    font-weight: bold;
+    font-size: 13px;
 }
 
-/* =========================
-   4. PENGATURAN SECTION
-========================= */
+/* SECTION UMUM */
 .section {
-    padding: 80px 7%;
-}
-
-.section h2 {
-    font-size: 32px;
-    margin-bottom: 20px;
-}
-
-.section p {
-    line-height: 1.8;
-}
-
-/* =========================
-   5. PROFIL DUDI
-========================= */
-#profil {
-    width: 100%;
-    min-height: 100vh;
-    padding: 70px 20px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    background: #ffffff;
-    gap: 20px;
-}
-
-/* GAMBAR PROFIL */
-#profil .profile-image {
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-#profil .profile-image img {
-    display: block;
-    width: 300px;
-    max-width: 100%;
-    height: 220px;
-    object-fit: cover;
-    border-radius: 20px;
-    margin: 0 auto;
-}
-
-/* TEKS PROFIL */
-#profil .profile-text {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: 100%;
-    max-width: 850px;
-    margin: 0 auto;
-    text-align: center;
-}
-
-#profil .profile-text .label {
-    margin-bottom: 20px;
-}
-
-#profil .profile-text h2 {
-    text-align: center;
-    margin-bottom: 20px;
-}
-
-#profil .profile-text h3 {
-    text-align: center;
-    margin: 15px 0;
-}
-
-#profil .profile-text p {
-    width: 100%;
-    text-align: center;
-    line-height: 1.8;
-    margin-bottom: 15px;
-}
-
-/* KOTAK DIVISI */
-#profil .info-box {
-    display: block;
-    width: 100%;
-    max-width: 600px;
-    margin: 15px auto;
-    padding: 25px 20px;
-    text-align: center;
-    background: #edf4ff;
-    border-radius: 15px;
-    box-shadow: 0 4px 15px #00000010;
-}
-
-#profil .info-box h3 {
-    margin: 0 0 12px;
-}
-
-#profil .info-box p {
-    margin: 0;
-}
-
-/* =========================
-   6. TIM KAMI
-========================= */
-.team-section {
-    background: #edf4ff;
+    padding: 80px 8%;
 }
 
 .section-heading {
     text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.section-heading h2,
+.section h2 {
+    color: var(--biru-tua);
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.section-heading p {
+    color: var(--abu);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* PROFIL DUDI */
+#profil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 85px 8%;
+    background: white;
+    text-align: center;
+}
+
+.profile-text {
+    max-width: 850px;
     margin-bottom: 35px;
+}
+
+.profile-text h2 {
+    margin-bottom: 15px;
+}
+
+.profile-text h3 {
+    color: var(--biru);
+    margin: 12px 0 18px;
+}
+
+.profile-text p {
+    color: var(--abu);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 14px;
+}
+
+.profile-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+
+    width: 100%;
+    max-width: 1000px;
+}
+
+.info-box {
+    padding: 28px;
+    text-align: left;
+
+    background: #f8fafc;
+    border: 1px solid var(--garis);
+    border-radius: 13px;
+
+    transition: 0.3s;
+}
+
+.info-box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(30,60,90,0.08);
+}
+
+.info-box h3 {
+    color: var(--biru-tua);
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.info-box p {
+    color: var(--abu);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* TIM KAMI */
+.team-section {
+    background: #f1f5f9;
 }
 
 .team-container {
@@ -258,93 +293,208 @@ h2 span {
 }
 
 .team-card {
+    padding: 30px 20px;
     text-align: center;
-    padding: 25px 15px;
+
     background: white;
-    border-radius: 18px;
-    box-shadow: 0 5px 20px #173e7012;
+    border: 1px solid var(--garis);
+    border-radius: 15px;
+
+    box-shadow: 0 5px 18px rgba(0,0,0,0.035);
+    transition: 0.3s;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(30,60,90,0.09);
 }
 
 .team-card img {
     width: 135px;
     height: 135px;
     object-fit: cover;
+
     border-radius: 50%;
-    margin-bottom: 18px;
-    background: #dbeafe;
+    border: 4px solid #e9f0f7;
+
+    margin: 0 auto 20px;
 }
 
 .team-card h3 {
-    font-size: 15px;
-    margin-bottom: 10px;
+    color: var(--biru-tua);
+    font-size: 14px;
+    line-height: 1.7;
 }
 
-.team-card p {
-    color: #2876d4;
-    font-size: 13px;
+/* LAPORAN INDIVIDU */
+.laporan-individu {
+    padding: 85px 7%;
+    background: white;
 }
 
-/* =========================
-   7. DOKUMENTASI
-========================= */
-.gallery {
+.judul-laporan {
+    max-width: 700px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.judul-laporan > span {
+    display: inline-block;
+    padding: 9px 16px;
+
+    color: var(--biru);
+    background: var(--biru-muda);
+
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.judul-laporan h2 {
+    color: var(--biru-tua);
+    font-size: 33px;
+    margin: 22px 0 15px;
+}
+
+.judul-laporan h2 b {
+    color: var(--biru);
+}
+
+.judul-laporan p {
+    color: var(--abu);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.laporan-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 22px;
+
+    max-width: 1150px;
+    margin: auto;
 }
 
-.gallery-card {
-    background: white;
-    border-radius: 15px;
-    overflow: hidden;
-    box-shadow: 0 5px 20px #173e7012;
-    padding-bottom: 20px;
+.laporan-card {
+    padding: 28px;
+
+    background: #ffffff;
+    border: 1px solid var(--garis);
+    border-radius: 14px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+    transition: 0.3s;
 }
 
-.gallery-card img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
+.laporan-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(35,65,100,0.09);
 }
 
-.gallery-card h3,
-.gallery-card p {
-    margin: 12px 17px;
+.laporan-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 52px;
+    height: 52px;
+    margin-bottom: 22px;
+
+    color: var(--biru);
+    background: var(--biru-muda);
+
+    border-radius: 12px;
+    font-size: 19px;
+    font-weight: bold;
 }
 
-/* =========================
-   8. MANFAAT PKL
-========================= */
+.laporan-content > span {
+    color: var(--biru);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.laporan-content h3 {
+    color: var(--biru-tua);
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 13px 0;
+}
+
+.laporan-content p {
+    color: var(--abu);
+    font-size: 13px;
+    line-height: 1.8;
+    min-height: 70px;
+    margin-bottom: 20px;
+}
+
+.btn-laporan {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 11px 16px;
+
+    background: var(--biru);
+    color: white;
+
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-laporan:hover {
+    background: var(--biru-tua);
+}
+
+/* MANFAAT PKL */
 .benefit-section {
-    background: #eaf3ff;
+    background: #edf3f9;
 }
 
 .benefit-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+    gap: 22px;
 }
 
 .benefit-card {
-    background: white;
-    padding: 30px 20px;
+    padding: 30px 22px;
     text-align: center;
-    border-radius: 17px;
-    box-shadow: 0 5px 20px #173e7012;
+
+    background: white;
+    border: 1px solid var(--garis);
+    border-radius: 14px;
+
+    transition: 0.3s;
+}
+
+.benefit-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 22px rgba(30,60,90,0.08);
 }
 
 .benefit-icon {
-    font-size: 38px;
-    margin-bottom: 15px;
+    font-size: 35px;
+    margin-bottom: 18px;
 }
 
 .benefit-card h3 {
+    color: var(--biru-tua);
+    font-size: 16px;
     margin-bottom: 12px;
 }
 
-/* =========================
-   9. PENUTUP
-========================= */
+.benefit-card p {
+    color: var(--abu);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* PENUTUP */
 .closing {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -353,294 +503,152 @@ h2 span {
     background: white;
 }
 
+.closing p {
+    color: var(--abu);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
 .thank-you {
-    background: #eaf3ff;
-    border-radius: 25px;
-    padding: 65px 25px;
+    padding: 60px 25px;
     text-align: center;
+
+    background: #eaf1f8;
+    border-radius: 17px;
 }
 
 .thank-you h2 {
-    font-size: 38px;
-    color: #1e5aab;
+    color: var(--biru-tua);
+    font-size: 35px;
+    margin-bottom: 15px;
 }
 
-/* =========================
-   10. FOOTER
-========================= */
+.thank-you p {
+    color: var(--abu);
+}
+
+/* FOOTER */
 footer {
-    background: #12366d;
-    color: white;
-    padding: 35px;
+    padding: 35px 20px;
     text-align: center;
+
+    background: #203f63;
+    color: white;
 }
 
 .footer-logo {
     display: flex;
-    justify-content: center;
     align-items: center;
-    gap: 8px;
+    justify-content: center;
+    gap: 10px;
     margin-bottom: 15px;
 }
 
 .footer-logo img {
-    width: 22px;
-    height: 22px;
+    width: 28px;
+    height: 28px;
     object-fit: contain;
 }
 
 .footer-logo h3 {
-    font-size: 18px;
-    color: white;
+    font-size: 17px;
 }
 
 footer p {
-    font-size: 13px;
+    color: #d5dfeb;
+    font-size: 12px;
     margin-top: 10px;
 }
 
-/* =========================
-   11. RESPONSIVE TABLET
-========================= */
-@media (max-width: 850px) {
+/* TABLET */
+@media (max-width: 900px) {
     .navbar {
         flex-direction: column;
     }
 
     .hero {
         flex-direction: column;
+        text-align: center;
     }
 
-    .closing {
-        display: flex;
-        flex-direction: column;
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image {
+        width: 100%;
     }
 
     .team-container,
-    .gallery,
     .benefit-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .laporan-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .closing {
         grid-template-columns: 1fr;
+    }
+}
+
+/* HP */
+@media (max-width: 600px) {
+    .navbar {
+        padding: 14px 5%;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 13px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .hero {
+        padding: 55px 6%;
     }
 
     .hero h1 {
         font-size: 32px;
     }
-}
 
-/* =========================
-   12. RESPONSIVE HP
-========================= */
-@media (max-width: 768px) {
-    #profil {
-        padding: 50px 15px;
+    .hero-image img {
+        height: 250px;
     }
 
-    #profil .info-box {
-        max-width: 100%;
-    }
-}
-
-@media (max-width: 500px) {
-    nav {
-        justify-content: center;
-        gap: 12px;
+    .section,
+    #profil,
+    .laporan-individu {
+        padding: 60px 6%;
     }
 
-    .section {
-        padding: 50px 5%;
+    .profile-cards,
+    .team-container,
+    .benefit-container,
+    .laporan-container {
+        grid-template-columns: 1fr;
     }
 
-    #profil .profile-image img {
-        max-width: 250px;
+    .section-heading h2,
+    .judul-laporan h2 {
+        font-size: 27px;
+    }
+
+    .profile-text h2 {
+        font-size: 29px;
     }
 
     .footer-logo h3 {
-        font-size: 15px;
-    }
-}
-
-
-/* PROFIL DUDI */
-#profil {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    padding: 70px 8%;
-}
-
-.profile-text {
-    max-width: 900px;
-    margin-bottom: 30px;
-}
-
-.profile-text p {
-    line-height: 1.8;
-    margin-bottom: 15px;
-}
-
-.profile-cards {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 25px;
-    width: 100%;
-    max-width: 900px;
-}
-
-.info-box {
-    background: #edf4ff;
-    padding: 30px 25px;
-    border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
-    transition: 0.3s;
-}
-
-.info-box:hover {
-    transform: translateY(-5px);
-}
-
-.info-box h3 {
-    color: #183e70;
-    margin-bottom: 12px;
-}
-
-.info-box p {
-    color: #34445a;
-    line-height: 1.7;
-}
-
-/* Tampilan HP */
-@media (max-width: 768px) {
-    .profile-cards {
-        grid-template-columns: 1fr;
-    }
-}
-
-/* LAPORAN PKL INDIVIDU */
-
-.laporan-individu {
-    padding: 80px 6%;
-    background: #f3f7ff;
-}
-
-.judul-laporan {
-    text-align: center;
-    max-width: 700px;
-    margin: 0 auto 45px;
-}
-
-.judul-laporan span {
-    color: #347fce;
-    background: #dcecff;
-    padding: 10px 18px;
-    border-radius: 30px;
-    font-size: 12px;
-    font-weight: bold;
-}
-
-.judul-laporan h2 {
-    font-size: 34px;
-    color: #1e293b;
-    margin-top: 25px;
-}
-
-.judul-laporan h2 b {
-    color: #347fce;
-}
-
-.judul-laporan p {
-    color: #64748b;
-    line-height: 1.8;
-}
-
-.laporan-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-    max-width: 1150px;
-    margin: auto;
-}
-
-.laporan-card {
-    background: white;
-    border-radius: 18px;
-    padding: 28px;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
-    transition: 0.3s;
-    border: 1px solid #e6edf7;
-}
-
-.laporan-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 15px 30px rgba(52,127,206,0.12);
-}
-
-.laporan-icon {
-    width: 55px;
-    height: 55px;
-    background: #e2efff;
-    color: #347fce;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 13px;
-    font-size: 20px;
-    font-weight: bold;
-    margin-bottom: 22px;
-}
-
-.laporan-content span {
-    font-size: 11px;
-    color: #347fce;
-    font-weight: bold;
-    letter-spacing: 1px;
-}
-
-.laporan-content h3 {
-    font-size: 17px;
-    color: #1e293b;
-    line-height: 1.5;
-    margin: 12px 0;
-}
-
-.laporan-content p {
-    color: #64748b;
-    font-size: 13px;
-    line-height: 1.8;
-    min-height: 70px;
-}
-
-.btn-laporan {
-    display: inline-flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-    background: #347fce;
-    color: white;
-    padding: 12px 17px;
-    border-radius: 8px;
-    font-size: 13px;
-    font-weight: bold;
-    text-decoration: none;
-    transition: 0.3s;
-}
-
-.btn-laporan:hover {
-    background: #205fa5;
-}
-
-@media (max-width: 900px) {
-    .laporan-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 600px) {
-    .laporan-container {
-        grid-template-columns: 1fr;
-    }
-
-    .judul-laporan h2 {
-        font-size: 27px;
+        font-size: 14px;
     }
 }
